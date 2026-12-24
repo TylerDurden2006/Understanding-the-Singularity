@@ -1,0 +1,322 @@
+---
+title: The intelligence curse
+tags:
+- singularity
+- reference
+- voices
+- political-economy
+- ai-alignment
+- decentralization
+updated: '2026-12-13'
+source: https://intelligence-curse.ai/
+author: Luke Drago, Rudolf Laine
+aliases:
+- The Intelligence Curse
+- 4.8 The Intelligence Curse
+- Intelligence Curse Essay Series
+- Avert Diffuse Democratize
+---
+
+[[03-Knowledge/1-Singularity/README|Singularity]]  /  People and ideas  /  05
+
+# The intelligence curse
+
+> [!info]- How to read the corrections
+> The assessments below are editorial judgments. The original statements and profiles retain their attribution. See the [[03-Knowledge/1-Singularity/06-Receipts-Critiques-and-Falsifiers/04-Singularity-First-Principles-Audit|first-principles audit]] for the reasoning.
+
+**Why might higher output leave people with less bargaining power?**
+
+The argument by Drago and Laine begins with dependence. When a firm needs many workers, those workers have some power over production. If a small group controls the productive assets, output can rise while that source of bargaining power falls.
+
+<img alt="Who depends on whom? — Employment · Firms need workers · Ownership · Assets receive income · Institutions · People retain a voice" width="720" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3MjAiIGhlaWdodD0iNDIxIiB2aWV3Qm94PSIwIDAgNzIwIDQyMSIgcm9sZT0iaW1nIj48dGl0bGU+V2hvIGRlcGVuZHMgb24gd2hvbT88L3RpdGxlPjxkZXNjPkVtcGxveW1lbnQgwrcgRmlybXMgbmVlZCB3b3JrZXJzIMK3IE93bmVyc2hpcCDCtyBBc3NldHMgcmVjZWl2ZSBpbmNvbWUgwrcgSW5zdGl0dXRpb25zIMK3IFBlb3BsZSByZXRhaW4gYSB2b2ljZTwvZGVzYz48cmVjdCB3aWR0aD0iNzIwIiBoZWlnaHQ9IjQyMSIgcng9IjE0IiBmaWxsPSIjRkFGOUY2Ii8+PHRleHQgeD0iMjkiIHk9IjM5IiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzQ2NUI2RCIgZm9udC13ZWlnaHQ9IjYwMCI+U0lOR1VMQVJJVFkgICAgLyAgICA0NSAgIMK3ICAgMDE8L3RleHQ+PHRleHQgeD0iNjkwIiB5PSIzOSIgZm9udC1mYW1pbHk9IidTZWdvZSBVSScsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjQUI0MzI5IiBmb250LXdlaWdodD0iNjAwIj5DT05DRVBUPC90ZXh0PjxwYXRoIGQ9Ik0zMCA1N0g2OTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Q3RDFDNSIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48dGV4dCB4PSIyOSIgeT0iMTA4IiBmb250LWZhbWlseT0iR2VvcmdpYSwgJ1RpbWVzIE5ldyBSb21hbicsIHNlcmlmIiBmb250LXNpemU9IjM2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxOTM1NTQiIGZvbnQtd2VpZ2h0PSI0MDAiPldobyBkZXBlbmRzIG9uIHdob20/PC90ZXh0Pjx0ZXh0IHg9IjMyMCIgeT0iMTY5IiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjUiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iI0FCNDMyOSIgZm9udC13ZWlnaHQ9IjYwMCI+RW1wbG95bWVudDwvdGV4dD48dGV4dCB4PSIzMjAiIHk9IjIwMyIgZm9udC1mYW1pbHk9IidTZWdvZSBVSScsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjIzIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxOTM1NTQiIGZvbnQtd2VpZ2h0PSI0MDAiPkZpcm1zIG5lZWQgd29ya2VyczwvdGV4dD48cGF0aCBkPSJNMzIwIDIyN0g2ODgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Q3RDFDNSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTU1IDEzMyBDNTUgMTczIDE0MyAxNzkgMTQzIDIyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQUI0MzI5IiBzdHJva2Utd2lkdGg9IjEuOSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik02MCAxMzMgQzYwIDE3MyAxNDggMTc5IDE0OCAyMjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0FCNDMyOSIgc3Ryb2tlLXdpZHRoPSIxLjkiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjUgMTMzIEM2NSAxNzMgMTUzIDE3OSAxNTMgMjI1IiBmaWxsPSJub25lIiBzdHJva2U9IiNBQjQzMjkiIHN0cm9rZS13aWR0aD0iMS45IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTcwIDEzMyBDNzAgMTczIDE1OCAxNzkgMTU4IDIyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQUI0MzI5IiBzdHJva2Utd2lkdGg9IjEuOSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik03NSAxMzMgQzc1IDE3MyAxNjMgMTc5IDE2MyAyMjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0FCNDMyOSIgc3Ryb2tlLXdpZHRoPSIxLjkiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNODAgMTMzIEM4MCAxNzMgMTY4IDE3OSAxNjggMjI1IiBmaWxsPSJub25lIiBzdHJva2U9IiNBQjQzMjkiIHN0cm9rZS13aWR0aD0iMS45IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTg1IDEzMyBDODUgMTczIDE3MyAxNzkgMTczIDIyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQUI0MzI5IiBzdHJva2Utd2lkdGg9IjEuOSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik05MCAxMzMgQzkwIDE3MyAxNzggMTc5IDE3OCAyMjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0FCNDMyOSIgc3Ryb2tlLXdpZHRoPSIxLjkiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNOTUgMTMzIEM5NSAxNzMgMTgzIDE3OSAxODMgMjI1IiBmaWxsPSJub25lIiBzdHJva2U9IiNBQjQzMjkiIHN0cm9rZS13aWR0aD0iMS45IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTE1MCAxODBoMTIwIiBmaWxsPSJub25lIiBzdHJva2U9IiNBQjQzMjkiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2Utb3BhY2l0eT0iMC43IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1kYXNoYXJyYXk9IjIgNSIvPjxjaXJjbGUgY3g9IjI4MCIgY3k9IjE4MCIgcj0iNCIgZmlsbD0iI0FCNDMyOSIvPjx0ZXh0IHg9IjMyMCIgeT0iMjYxIiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjUiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzE3NjU1MyIgZm9udC13ZWlnaHQ9IjYwMCI+T3duZXJzaGlwPC90ZXh0Pjx0ZXh0IHg9IjMyMCIgeT0iMjk1IiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjMiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzE5MzU1NCIgZm9udC13ZWlnaHQ9IjQwMCI+QXNzZXRzIHJlY2VpdmUgaW5jb21lPC90ZXh0PjxwYXRoIGQ9Ik0zMjAgMzE5SDY4OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDdEMUM1IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTQzIDIyNSBDMTQzIDI2NSA1NSAyNzEgNTUgMzE3IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzY1NTMiIHN0cm9rZS13aWR0aD0iMS45IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTE0OCAyMjUgQzE0OCAyNjUgNjAgMjcxIDYwIDMxNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTc2NTUzIiBzdHJva2Utd2lkdGg9IjEuOSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xNTMgMjI1IEMxNTMgMjY1IDY1IDI3MSA2NSAzMTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3NjU1MyIgc3Ryb2tlLXdpZHRoPSIxLjkiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTU4IDIyNSBDMTU4IDI2NSA3MCAyNzEgNzAgMzE3IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzY1NTMiIHN0cm9rZS13aWR0aD0iMS45IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTE2MyAyMjUgQzE2MyAyNjUgNzUgMjcxIDc1IDMxNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTc2NTUzIiBzdHJva2Utd2lkdGg9IjEuOSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xNjggMjI1IEMxNjggMjY1IDgwIDI3MSA4MCAzMTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3NjU1MyIgc3Ryb2tlLXdpZHRoPSIxLjkiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTczIDIyNSBDMTczIDI2NSA4NSAyNzEgODUgMzE3IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzY1NTMiIHN0cm9rZS13aWR0aD0iMS45IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTE3OCAyMjUgQzE3OCAyNjUgOTAgMjcxIDkwIDMxNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTc2NTUzIiBzdHJva2Utd2lkdGg9IjEuOSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xODMgMjI1IEMxODMgMjY1IDk1IDI3MSA5NSAzMTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3NjU1MyIgc3Ryb2tlLXdpZHRoPSIxLjkiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTUwIDI3MmgxMjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3NjU1MyIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1vcGFjaXR5PSIwLjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWRhc2hhcnJheT0iMiA1Ii8+PGNpcmNsZSBjeD0iMjgwIiBjeT0iMjcyIiByPSI0IiBmaWxsPSIjMTc2NTUzIi8+PHRleHQgeD0iMzIwIiB5PSIzNTMiIGZvbnQtZmFtaWx5PSInU2Vnb2UgVUknLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMTkzNTU0IiBmb250LXdlaWdodD0iNjAwIj5JbnN0aXR1dGlvbnM8L3RleHQ+PHRleHQgeD0iMzIwIiB5PSIzODciIGZvbnQtZmFtaWx5PSInU2Vnb2UgVUknLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMTkzNTU0IiBmb250LXdlaWdodD0iNDAwIj5QZW9wbGUgcmV0YWluIGEgdm9pY2U8L3RleHQ+PHBhdGggZD0iTTU1IDMxNyBDNTUgMzU3IDE0MyAzNjMgMTQzIDQwOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTkzNTU0IiBzdHJva2Utd2lkdGg9IjEuOSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik02MCAzMTcgQzYwIDM1NyAxNDggMzYzIDE0OCA0MDkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE5MzU1NCIgc3Ryb2tlLXdpZHRoPSIxLjkiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjUgMzE3IEM2NSAzNTcgMTUzIDM2MyAxNTMgNDA5IiBmaWxsPSJub25lIiBzdHJva2U9IiMxOTM1NTQiIHN0cm9rZS13aWR0aD0iMS45IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTcwIDMxNyBDNzAgMzU3IDE1OCAzNjMgMTU4IDQwOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTkzNTU0IiBzdHJva2Utd2lkdGg9IjEuOSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik03NSAzMTcgQzc1IDM1NyAxNjMgMzYzIDE2MyA0MDkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE5MzU1NCIgc3Ryb2tlLXdpZHRoPSIxLjkiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNODAgMzE3IEM4MCAzNTcgMTY4IDM2MyAxNjggNDA5IiBmaWxsPSJub25lIiBzdHJva2U9IiMxOTM1NTQiIHN0cm9rZS13aWR0aD0iMS45IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTg1IDMxNyBDODUgMzU3IDE3MyAzNjMgMTczIDQwOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTkzNTU0IiBzdHJva2Utd2lkdGg9IjEuOSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik05MCAzMTcgQzkwIDM1NyAxNzggMzYzIDE3OCA0MDkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE5MzU1NCIgc3Ryb2tlLXdpZHRoPSIxLjkiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNOTUgMzE3IEM5NSAzNTcgMTgzIDM2MyAxODMgNDA5IiBmaWxsPSJub25lIiBzdHJva2U9IiMxOTM1NTQiIHN0cm9rZS13aWR0aD0iMS45IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTE1MCAzNjRoMTIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxOTM1NTQiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2Utb3BhY2l0eT0iMC43IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1kYXNoYXJyYXk9IjIgNSIvPjxjaXJjbGUgY3g9IjI4MCIgY3k9IjM2NCIgcj0iNCIgZmlsbD0iIzE5MzU1NCIvPjwvc3ZnPg==">
+
+The comparison with resource wealth turns on institutions. Two places with the same productive capacity can distribute income and influence differently. Look separately at who owns the assets, who receives the proceeds, and who can challenge a decision.
+
+**In this note**
+
+[[#Seven chapters on power and ownership|Seven chapters on power and ownership]]
+
+> [!info]- Sources and dates
+> 4.8-The-Intelligence-Curse-Drago-and-Laine
+> The dates, evidence labels, and first-person accounts belong to the original research. A forecast records a view at the time.
+
+## Seven chapters on power and ownership
+
+> [!tip]- Chapter links
+> - [[#Source Chapter Map|Source Chapter Map]]
+> - [[#Chapter 1 & 2: Thesis and Pyramid Replacement|Chapter 1 & 2: Thesis and Pyramid Replacement]]
+> - [[#Chapter 3: Capital, AGI, and Human Ambition|Chapter 3: Capital, AGI, and Human Ambition]]
+> - [[#Chapter 4: Defining the Intelligence Curse|Chapter 4: Defining the Intelligence Curse]]
+> - [[#Chapter 5: Shaping the Social Contract|Chapter 5: Shaping the Social Contract]]
+> - [[#Chapter 6: Breaking the Intelligence Curse (Technical and Policy Blueprint)|Chapter 6: Breaking the Intelligence Curse…]]
+> - [[#Chapter 7: History is Yours to Write (Action Procedure)|Chapter 7: History is Yours to Write (Action…]]
+> - [[#Integration with Your AI Engineering and Singularity Canon|Integration with Your AI Engineering and…]]
+
+[[LIFE OS -- Command Center|Command Center]] › [[03-Knowledge/README|03-Knowledge]] › [[03-Knowledge/1-Singularity/README|1-Singularity]] › [[03-Knowledge/1-Singularity/README#Earlier index · 4 Voices|4-Voices]] › **4.8 The Intelligence Curse**
+
+
+> [!abstract] Source, Authors, and Core Thesis
+> **Source:** [The Intelligence Curse](https://intelligence-curse.ai/) ([PDF](https://intelligence-curse.ai/intelligence-curse.pdf)) by Luke Drago and Rudolf Laine (`7` chapters, `~21,000` words). Both authors founded Workshop Labs PBC to build verifiably-private, user-aligned AI and later joined Thinking Machines.
+>
+> Labor-replacing AGI removes the economic need for regular people. When states and companies earn wealth from AI instead of human labor, they lose the incentive to invest in citizens. Breaking this dynamic requires differential technology development across three pillars: **Avert**, **Diffuse**, and **Democratize**.
+
+<img alt="Three responses to concentrated power — Avert dangerous outcomes. Diffuse access to useful tools. Democratize oversight and ownership" width="720" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3MjAiIGhlaWdodD0iMzQ4IiB2aWV3Qm94PSIwIDAgNzIwIDM0OCIgcm9sZT0iaW1nIj48dGl0bGU+VGhyZWUgcmVzcG9uc2VzIHRvIGNvbmNlbnRyYXRlZCBwb3dlcjwvdGl0bGU+PGRlc2M+QXZlcnQgZGFuZ2Vyb3VzIG91dGNvbWVzLiBEaWZmdXNlIGFjY2VzcyB0byB1c2VmdWwgdG9vbHMuIERlbW9jcmF0aXplIG92ZXJzaWdodCBhbmQgb3duZXJzaGlwPC9kZXNjPjxyZWN0IHdpZHRoPSI3MjAiIGhlaWdodD0iMzQ4IiByeD0iMTQiIGZpbGw9IiNGQUY5RjYiLz48dGV4dCB4PSIyOSIgeT0iMzkiIGZvbnQtZmFtaWx5PSInU2Vnb2UgVUknLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjNDY1QjZEIiBmb250LXdlaWdodD0iNjAwIj5TSU5HVUxBUklUWSAgICAvICAgIDQ1ICAgwrcgICAwNDwvdGV4dD48dGV4dCB4PSI2OTAiIHk9IjM5IiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiNBQjQzMjkiIGZvbnQtd2VpZ2h0PSI2MDAiPlNPVVJDRSBNT0RFTDwvdGV4dD48cGF0aCBkPSJNMzAgNTdINjkwIiBmaWxsPSJub25lIiBzdHJva2U9IiNEN0QxQzUiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHRleHQgeD0iMjkiIHk9IjEwOCIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsICdUaW1lcyBOZXcgUm9tYW4nLCBzZXJpZiIgZm9udC1zaXplPSIzMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMTkzNTU0IiBmb250LXdlaWdodD0iNDAwIj5UaHJlZSByZXNwb25zZXMgdG8gY29uY2VudHJhdGVkIHBvd2VyPC90ZXh0PjxwYXRoIGQ9Ik01MCAxMzIgQzUwIDE2NCAxMDYgMTY0IDEwNiAxOTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0FCNDMyOSIgc3Ryb2tlLXdpZHRoPSIxLjY1IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTU0IDEzMiBDNTQgMTY0IDExMCAxNjQgMTEwIDE5OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQUI0MzI5IiBzdHJva2Utd2lkdGg9IjEuNjUiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNTggMTMyIEM1OCAxNjQgMTE0IDE2NCAxMTQgMTk4IiBmaWxsPSJub25lIiBzdHJva2U9IiNBQjQzMjkiIHN0cm9rZS13aWR0aD0iMS42NSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik02MiAxMzIgQzYyIDE2NCAxMTggMTY0IDExOCAxOTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0FCNDMyOSIgc3Ryb2tlLXdpZHRoPSIxLjY1IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTY2IDEzMiBDNjYgMTY0IDEyMiAxNjQgMTIyIDE5OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQUI0MzI5IiBzdHJva2Utd2lkdGg9IjEuNjUiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNzAgMTMyIEM3MCAxNjQgMTI2IDE2NCAxMjYgMTk4IiBmaWxsPSJub25lIiBzdHJva2U9IiNBQjQzMjkiIHN0cm9rZS13aWR0aD0iMS42NSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik03NCAxMzIgQzc0IDE2NCAxMzAgMTY0IDEzMCAxOTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0FCNDMyOSIgc3Ryb2tlLXdpZHRoPSIxLjY1IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHRleHQgeD0iMTY0IiB5PSIxNzAiIGZvbnQtZmFtaWx5PSInU2Vnb2UgVUknLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjQUI0MzI5IiBmb250LXdlaWdodD0iNjAwIj4wMTwvdGV4dD48dGV4dCB4PSIyMTUiIHk9IjE3MCIgZm9udC1mYW1pbHk9IidTZWdvZSBVSScsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjIzIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxOTM1NTQiIGZvbnQtd2VpZ2h0PSI0MDAiPkF2ZXJ0IGRhbmdlcm91cyBvdXRjb21lczwvdGV4dD48cGF0aCBkPSJNMTA2IDE5OCBDMTA2IDIzMCA1MCAyMzAgNTAgMjY0IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzY1NTMiIHN0cm9rZS13aWR0aD0iMS42NSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xMTAgMTk4IEMxMTAgMjMwIDU0IDIzMCA1NCAyNjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3NjU1MyIgc3Ryb2tlLXdpZHRoPSIxLjY1IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTExNCAxOTggQzExNCAyMzAgNTggMjMwIDU4IDI2NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTc2NTUzIiBzdHJva2Utd2lkdGg9IjEuNjUiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTE4IDE5OCBDMTE4IDIzMCA2MiAyMzAgNjIgMjY0IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzY1NTMiIHN0cm9rZS13aWR0aD0iMS42NSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xMjIgMTk4IEMxMjIgMjMwIDY2IDIzMCA2NiAyNjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3NjU1MyIgc3Ryb2tlLXdpZHRoPSIxLjY1IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTEyNiAxOTggQzEyNiAyMzAgNzAgMjMwIDcwIDI2NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTc2NTUzIiBzdHJva2Utd2lkdGg9IjEuNjUiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTMwIDE5OCBDMTMwIDIzMCA3NCAyMzAgNzQgMjY0IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzY1NTMiIHN0cm9rZS13aWR0aD0iMS42NSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjx0ZXh0IHg9IjE2NCIgeT0iMjM2IiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjEiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzE3NjU1MyIgZm9udC13ZWlnaHQ9IjYwMCI+MDI8L3RleHQ+PHRleHQgeD0iMjE1IiB5PSIyMzYiIGZvbnQtZmFtaWx5PSInU2Vnb2UgVUknLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMTkzNTU0IiBmb250LXdlaWdodD0iNDAwIj5EaWZmdXNlIGFjY2VzcyB0byB1c2VmdWwgdG9vbHM8L3RleHQ+PHBhdGggZD0iTTUwIDI2NCBDNTAgMjk2IDEwNiAyOTYgMTA2IDMzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTkzNTU0IiBzdHJva2Utd2lkdGg9IjEuNjUiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNTQgMjY0IEM1NCAyOTYgMTEwIDI5NiAxMTAgMzMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxOTM1NTQiIHN0cm9rZS13aWR0aD0iMS42NSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik01OCAyNjQgQzU4IDI5NiAxMTQgMjk2IDExNCAzMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE5MzU1NCIgc3Ryb2tlLXdpZHRoPSIxLjY1IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTYyIDI2NCBDNjIgMjk2IDExOCAyOTYgMTE4IDMzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTkzNTU0IiBzdHJva2Utd2lkdGg9IjEuNjUiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNjYgMjY0IEM2NiAyOTYgMTIyIDI5NiAxMjIgMzMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxOTM1NTQiIHN0cm9rZS13aWR0aD0iMS42NSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik03MCAyNjQgQzcwIDI5NiAxMjYgMjk2IDEyNiAzMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE5MzU1NCIgc3Ryb2tlLXdpZHRoPSIxLjY1IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTc0IDI2NCBDNzQgMjk2IDEzMCAyOTYgMTMwIDMzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTkzNTU0IiBzdHJva2Utd2lkdGg9IjEuNjUiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48dGV4dCB4PSIxNjQiIHk9IjMwMiIgZm9udC1mYW1pbHk9IidTZWdvZSBVSScsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjIxIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxOTM1NTQiIGZvbnQtd2VpZ2h0PSI2MDAiPjAzPC90ZXh0Pjx0ZXh0IHg9IjIxNSIgeT0iMzAyIiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjMiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzE5MzU1NCIgZm9udC13ZWlnaHQ9IjQwMCI+RGVtb2NyYXRpemUgb3ZlcnNpZ2h0IGFuZCBvd25lcnNoaXA8L3RleHQ+PC9zdmc+">
+
+- **A** — Labor-Replacing AGI
+- **B** — Ch. 2: Pyramid Replacement · Entry freezes to C-suite cuts
+- **C** — Ch. 3: Capital Beats Talent · Frozen social mobility
+- **D** — Ch. 4: The Intelligence Curse · Rentier states drop human ROI
+- **E** — Ch. 5: Broken Social Contract · Disempowerment or stasis
+- **F** — Differential Tech Development
+- **G** — 1. Avert · Bio, cyber, alignment, control · Prevent centralizing panics
+- **H** — 2. Diffuse · Augmenting tools now · User-aligned AI long-term
+- **I** — 3. Democratize · Digital advocates, AI auditors · Fast courts, public stakes
+- **J** — Good Outcome · Humans stay economically relevant · and control their future
+
+**Connections**
+
+- A → B
+- B → C
+- C → D
+- D → E
+- F → G
+- F → H
+- F → I
+- G → J
+- H → J
+- I → J
+
+### Source Chapter Map
+
+| Chapter | Title | Source Page | Core Argument |
+| :--- | :--- | :--- | :--- |
+| 1 | Introduction | [intelligence-curse.ai/](https://intelligence-curse.ai/) | AGI creates rentier incentives that break the social contract unless we change the tech tree |
+| 2 | Pyramid Replacement | [/pyramid/](https://intelligence-curse.ai/pyramid/) | AI hollows out white-collar pyramids from entry-level freezes up to the C-suite |
+| 3 | Capital, AGI, and Human Ambition | [/capital/](https://intelligence-curse.ai/capital/) | AI turns capital into copyable talent, ends outlier social mobility, and locks in elites |
+| 4 | Defining the Intelligence Curse | [/defining/](https://intelligence-curse.ai/defining/) | AGI replicates and amplifies the resource curse with zero depletion pressure |
+| 5 | Shaping the Social Contract | [/shaping/](https://intelligence-curse.ai/shaping/) | Material incentives steer institutions, so differential tech development is the primary lever |
+| 6 | Breaking the Intelligence Curse | [/breaking/](https://intelligence-curse.ai/breaking/) | Full engineering and policy roadmap across Avert, Diffuse, and Democratize |
+| 7 | History is Yours to Write | [/history/](https://intelligence-curse.ai/history/) | Rejects denial and passive optimism, and gives concrete actions by role |
+
+---
+
+### Chapter 1 & 2: Thesis and Pyramid Replacement
+
+> [!note] What the evidence supports
+> Employers can rely less on workers. States still face voters, legitimacy and organized opposition. Test each dependency separately. Competition, taxation and public ownership can change rights. The resource-curse analogy identifies risk. Check effective concentration and votes.
+
+#### Why AI Breaks Past Automation Patterns
+AI labs define AGI as a highly autonomous system that outperforms humans at most economically valuable work. The authors cite rapid benchmark progress across coding (`4.4%` in `2023` to `49%` in early `2025`), competitive programming (`>99.5th` percentile), PhD-level science questions, and METR's `7`-month task-horizon doubling trend. Governments treat this race as strategic, from the `2024` US-China Commission recommendation to the `$500 billion` Project Stargate announcement.
+
+Past workplace tools, such as laptops, acted as complements because a human operator had to run them. Labor-replacing AI acts as a direct substitute. Suppose an AI does junior work `20%` faster, `10%` better, and at `$10,000` per year (`80%+` cost cut). Market competition then forces firms to adopt it and cut headcount.
+
+#### The Six Stages of Pyramid Replacement
+Medium and large white-collar firms use pyramid org charts that normally replenish senior ranks by hiring and training entry-level analysts. AI breaks this pipeline from the bottom up:
+
+1. **Stage 1 (Slowdown):** Firms deploy early AI scaffolds and slash entry-level hiring without mass layoffs.
+2. **Stage 2 (Entry Freeze):** Entry-level hiring ends, and junior hiring drops as remaining staff advance.
+3. **Stage 3 (Shock Layoffs):** AI performs better without junior interruptions. A downturn or weak earnings report triggers layoffs that erase entry layers and hit middle management.
+4. **Stage 4 (Broad Replacement):** AI completes medium-horizon work across the firm. Shareholder pressure drives deeper cuts until AI handles almost every role.
+5. **Stage 5 (C-Suite Only):** Only executives remain to direct large swarms of AI agents and tools.
+6. **Stage 6 (Full Automation):** In some firms, boards see that AI tracks every internal and external signal better than human executives, so day-to-day human management disappears.
+
+#### Caveats, Wages, and UBI Limits
+Diffusion barriers slow this progression: regulation, leadership skepticism, unions, high compute costs, and lack of competitive pressure. Replacement is also jagged across functions. Clean digital roles (such as software engineering) fall faster than senior roles anchored in prestige, interpersonal trust, long-horizon judgment, or hard-to-verify criteria.
+
+Standard claims that "new jobs will raise wages" fail under general cognitive substitution. Korinek and Suh show wages collapse as the share of unautomatable tasks approaches zero. Matthew Barnett identifies three wage-collapse drivers. First, an AI labor-supply explosion shifts returns from labor to capital. Second, fixed inputs (such as land) capture larger output shares. Third, AI lacks a human biological minimum wage.
+
+Barnett estimates a `1 in 3` chance that human wages fall below subsistence before `2045`, and a `2 in 3` chance before `2125`. Displaced white-collar workers face shrinking blue-collar refuge as autonomous vehicles and general-purpose robotics advance. Expanding UBI faces severe fiscal and cultural limits. Tight debt, projected US Social Security exhaustion in `2033`, and delayed robotics growth constrain budgets. Ambitious workers also resent losing upward career tracks.
+
+---
+
+<img alt="Three distinct protections — Control · Limit harmful actions · Access · Share productive tools · Ownership · Share the proceeds" width="720" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3MjAiIGhlaWdodD0iNDIxIiB2aWV3Qm94PSIwIDAgNzIwIDQyMSIgcm9sZT0iaW1nIj48dGl0bGU+VGhyZWUgZGlzdGluY3QgcHJvdGVjdGlvbnM8L3RpdGxlPjxkZXNjPkNvbnRyb2wgwrcgTGltaXQgaGFybWZ1bCBhY3Rpb25zIMK3IEFjY2VzcyDCtyBTaGFyZSBwcm9kdWN0aXZlIHRvb2xzIMK3IE93bmVyc2hpcCDCtyBTaGFyZSB0aGUgcHJvY2VlZHM8L2Rlc2M+PHJlY3Qgd2lkdGg9IjcyMCIgaGVpZ2h0PSI0MjEiIHJ4PSIxNCIgZmlsbD0iI0ZBRjlGNiIvPjx0ZXh0IHg9IjI5IiB5PSIzOSIgZm9udC1mYW1pbHk9IidTZWdvZSBVSScsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiM0NjVCNkQiIGZvbnQtd2VpZ2h0PSI2MDAiPlNJTkdVTEFSSVRZICAgIC8gICAgNDUgICDCtyAgIDAyPC90ZXh0Pjx0ZXh0IHg9IjY5MCIgeT0iMzkiIGZvbnQtZmFtaWx5PSInU2Vnb2UgVUknLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iI0FCNDMyOSIgZm9udC13ZWlnaHQ9IjYwMCI+UkVBRElORyBLRVk8L3RleHQ+PHBhdGggZD0iTTMwIDU3SDY5MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDdEMUM1IiBzdHJva2Utd2lkdGg9IjEuNCIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjx0ZXh0IHg9IjI5IiB5PSIxMDgiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLCAnVGltZXMgTmV3IFJvbWFuJywgc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzE5MzU1NCIgZm9udC13ZWlnaHQ9IjQwMCI+VGhyZWUgZGlzdGluY3QgcHJvdGVjdGlvbnM8L3RleHQ+PHRleHQgeD0iMzIwIiB5PSIxNjkiIGZvbnQtZmFtaWx5PSInU2Vnb2UgVUknLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNSIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjQUI0MzI5IiBmb250LXdlaWdodD0iNjAwIj5Db250cm9sPC90ZXh0Pjx0ZXh0IHg9IjMyMCIgeT0iMjAzIiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjMiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzE5MzU1NCIgZm9udC13ZWlnaHQ9IjQwMCI+TGltaXQgaGFybWZ1bCBhY3Rpb25zPC90ZXh0PjxwYXRoIGQ9Ik0zMjAgMjI3SDY4OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDdEMUM1IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzEgMjIxQzE1MCAyMjEgMTExIDE1MCAyNzIgMTUwIiBmaWxsPSJub25lIiBzdHJva2U9IiNBQjQzMjkiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTMxIDIyNEMxNTAgMjI0IDExMSAxNTYgMjcyIDE1NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQUI0MzI5IiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMjdDMTUwIDIyNyAxMTEgMTYyIDI3MiAxNjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0FCNDMyOSIgc3Ryb2tlLXdpZHRoPSIxLjciIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzEgMjMwQzE1MCAyMzAgMTExIDE2OCAyNzIgMTY4IiBmaWxsPSJub25lIiBzdHJva2U9IiNBQjQzMjkiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTMxIDIzM0MxNTAgMjMzIDExMSAxNzQgMjcyIDE3NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQUI0MzI5IiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMzZDMTUwIDIzNiAxMTEgMTgwIDI3MiAxODAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0FCNDMyOSIgc3Ryb2tlLXdpZHRoPSIxLjciIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzEgMjM5QzE1MCAyMzkgMTExIDE4NiAyNzIgMTg2IiBmaWxsPSJub25lIiBzdHJva2U9IiNBQjQzMjkiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTMxIDI0MkMxNTAgMjQyIDExMSAxOTIgMjcyIDE5MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQUI0MzI5IiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyNDVDMTUwIDI0NSAxMTEgMTk4IDI3MiAxOTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0FCNDMyOSIgc3Ryb2tlLXdpZHRoPSIxLjciIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzEgMjQ4QzE1MCAyNDggMTExIDIwNCAyNzIgMjA0IiBmaWxsPSJub25lIiBzdHJva2U9IiNBQjQzMjkiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMjkyIiBjeT0iMTc4IiByPSIzLjciIGZpbGw9IiNBQjQzMjkiLz48dGV4dCB4PSIzMjAiIHk9IjI2MSIgZm9udC1mYW1pbHk9IidTZWdvZSBVSScsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxNzY1NTMiIGZvbnQtd2VpZ2h0PSI2MDAiPkFjY2VzczwvdGV4dD48dGV4dCB4PSIzMjAiIHk9IjI5NSIgZm9udC1mYW1pbHk9IidTZWdvZSBVSScsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjIzIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxOTM1NTQiIGZvbnQtd2VpZ2h0PSI0MDAiPlNoYXJlIHByb2R1Y3RpdmUgdG9vbHM8L3RleHQ+PHBhdGggZD0iTTMyMCAzMTlINjg4IiBmaWxsPSJub25lIiBzdHJva2U9IiNEN0QxQzUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyNTNDMTUwIDI1MyAxMTEgMjQyIDI3MiAyNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3NjU1MyIgc3Ryb2tlLXdpZHRoPSIxLjciIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzEgMjU2QzE1MCAyNTYgMTExIDI0OCAyNzIgMjQ4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzY1NTMiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTMxIDI1OUMxNTAgMjU5IDExMSAyNTQgMjcyIDI1NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTc2NTUzIiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyNjJDMTUwIDI2MiAxMTEgMjYwIDI3MiAyNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3NjU1MyIgc3Ryb2tlLXdpZHRoPSIxLjciIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzEgMjY1QzE1MCAyNjUgMTExIDI2NiAyNzIgMjY2IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzY1NTMiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTMxIDI2OEMxNTAgMjY4IDExMSAyNzIgMjcyIDI3MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTc2NTUzIiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyNzFDMTUwIDI3MSAxMTEgMjc4IDI3MiAyNzgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3NjU1MyIgc3Ryb2tlLXdpZHRoPSIxLjciIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzEgMjc0QzE1MCAyNzQgMTExIDI4NCAyNzIgMjg0IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzY1NTMiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTMxIDI3N0MxNTAgMjc3IDExMSAyOTAgMjcyIDI5MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTc2NTUzIiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyODBDMTUwIDI4MCAxMTEgMjk2IDI3MiAyOTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3NjU1MyIgc3Ryb2tlLXdpZHRoPSIxLjciIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIyOTIiIGN5PSIyNzAiIHI9IjMuNyIgZmlsbD0iIzE3NjU1MyIvPjx0ZXh0IHg9IjMyMCIgeT0iMzUzIiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjUiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzE5MzU1NCIgZm9udC13ZWlnaHQ9IjYwMCI+T3duZXJzaGlwPC90ZXh0Pjx0ZXh0IHg9IjMyMCIgeT0iMzg3IiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjMiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzE5MzU1NCIgZm9udC13ZWlnaHQ9IjQwMCI+U2hhcmUgdGhlIHByb2NlZWRzPC90ZXh0PjxwYXRoIGQ9Ik0zMSAyODVDMTUwIDI4NSAxMTEgMzM0IDI3MiAzMzQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE5MzU1NCIgc3Ryb2tlLXdpZHRoPSIxLjciIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzEgMjg4QzE1MCAyODggMTExIDM0MCAyNzIgMzQwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxOTM1NTQiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTMxIDI5MUMxNTAgMjkxIDExMSAzNDYgMjcyIDM0NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTkzNTU0IiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyOTRDMTUwIDI5NCAxMTEgMzUyIDI3MiAzNTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE5MzU1NCIgc3Ryb2tlLXdpZHRoPSIxLjciIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzEgMjk3QzE1MCAyOTcgMTExIDM1OCAyNzIgMzU4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxOTM1NTQiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTMxIDMwMEMxNTAgMzAwIDExMSAzNjQgMjcyIDM2NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTkzNTU0IiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAzMDNDMTUwIDMwMyAxMTEgMzcwIDI3MiAzNzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE5MzU1NCIgc3Ryb2tlLXdpZHRoPSIxLjciIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzEgMzA2QzE1MCAzMDYgMTExIDM3NiAyNzIgMzc2IiBmaWxsPSJub25lIiBzdHJva2U9IiMxOTM1NTQiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTMxIDMwOUMxNTAgMzA5IDExMSAzODIgMjcyIDM4MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTkzNTU0IiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAzMTJDMTUwIDMxMiAxMTEgMzg4IDI3MiAzODgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE5MzU1NCIgc3Ryb2tlLXdpZHRoPSIxLjciIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIyOTIiIGN5PSIzNjIiIHI9IjMuNyIgZmlsbD0iIzE5MzU1NCIvPjwvc3ZnPg==">
+
+**Control** — Limit harmful actions · **Access** — Share productive tools · **Ownership** — Share the proceeds
+
+### Chapter 3: Capital, AGI, and Human Ambition
+
+The common claim that money loses value after AGI is backwards. Unless one single planner controls everything, multiple actors still trade finite resources through prices. Labor-replacing AI makes capital a direct substitute for human mental and physical effort.
+
+#### Why Money Currently Fails to Buy Top Talent
+Today, financial capital struggles to beat top human talent for three reasons:
+- **Legibility:** Capital holders cannot judge rare talent accurately unless they hold domain skill themselves.
+- **Scarcity:** Exceptional talent is rare, and credentialed talent is even rarer.
+- **Intrinsic mission:** Top artists, mathematicians, and founders hold personal convictions that resist pure buyouts.
+
+Labor-replacing AI eliminates all three frictions. Anyone with a GPU budget can copy an AI star researcher. Competition among copies crushes the price of intelligence, and AI accepts tedious work without mission conflict. As a result, the power of capital to buy real-world outcomes rises sharply while the bargaining power of human labor collapses.
+
+#### Closing the Five Routes to Outlier Power
+Social progress relies on outsiders who start without capital, achieve outlier success, and disrupt entrenched incumbents. Labor-replacing AI narrows or closes nearly every path:
+
+| Path to Outlier Power | Short-Term Effect | Long-Term Post-AGI Effect |
+| :--- | :--- | :--- |
+| **Entrepreneurship** | Small teams gain speed and lower skill barriers | Capital funds deploy hundreds of AI-run startups directly without human founders |
+| **Hard Sciences** | Faster research throughput | Crisp reward signals let AI surpass human discovery within years |
+| **Intellectuals** | Easier writing and synthesis | A flood of AI worldviews drowns out individual human thinkers |
+| **Politics** | Lower campaign costs | Most resilient due to human voter preference, yet exposed to AI avatars and memetic warfare |
+| **Military** | Centralized, code-enforced armies | Cheap drones or AI coups offer instability, not healthy social renewal |
+
+#### Why Enforced Equality Fails and the Default Outcome
+Walter Scheidel's *The Great Leveler* shows that historic reductions in inequality come from the "Four Horsemen of Leveling": total war, violent revolution, state collapse, and pandemics. Conscious political redistribution rarely levels capital. During a capital-intensive AGI race, states compete to attract capital and AI firms rather than tax them heavily.
+
+Cross-border inequality worsens too, because states rarely extend UBI to non-citizens and lose the economic motive to welcome immigrants. This trend produces a global caste system fixed by birthplace.
+
+By default, society settles into one of three equilibria:
+1. **Best default case:** A richer, unequal, frozen Norway where pre-AGI asset owners form a permanent caste and social mobility ends.
+2. **Worse case:** An AI trillionaire aristocracy with unchecked power disparities normalized by culture and persuasive AI.
+3. **Worst case:** Human extinction caused by prolonged optimization for AI power over human survival.
+
+---
+
+### Chapter 4: Defining the Intelligence Curse
+
+> [!note] What the evidence supports
+> Firms can depend less on labor while states still need legitimacy, consumption and cooperation. Track each channel independently.
+
+#### Why Powerful Actors Care About Citizens Today
+States and companies invest in regular people for two non-altruistic reasons. First, citizens generate tax or profit returns. Second, citizens affect power retention through votes or credible threats. Diversified economies rely on income taxes, so states build schools, roads, courts, free speech, competitive markets, and safety nets to make citizens productive. Corporations similarly pay high salaries and lavish perks when skilled human labor is scarce.
+
+#### The Resource Curse Parallel
+Rentier states derive most revenue from natural resources instead of taxing citizens. The Democratic Republic of the Congo holds over `$24 trillion` in untapped minerals. Yet `73.5%` of its population lived on less than `$2.15` per day in `2024`. When wealth flows from the ground, rulers gain no financial return from schools or broad prosperity.
+
+Comparative politics work by Eibl and Hertog contrasts Oman and Equatorial Guinea, which earned comparable rents (`>$8,000` per capita during `1995-2014`). Oman expanded public services under Sultan Qaboos (cutting child mortality from `159` to `9` per `1,000` live births between `1971` and `2010`), while Equatorial Guinea remained a narrow kleptocracy (infant mortality `263` to `109`). Rulers fund welfare mainly when credible threats force co-optation.
+
+#### Why the Intelligence Curse Is Stronger Than Oil
+AGI resembles oil more than a plow. It requires immense capital, concentrates in a few labs and chip or energy suppliers, and decouples revenue from citizens. Worse than oil, AI improves continuously, replaces humans across the economy, military, and bureaucracy, and never depletes. Post-AGI states face zero long-term pressure to diversify back into human labor.
+
+Even roles where people prefer humans (such as teachers) collapse if states lose the economic ROI to fund schools. Revenue shifts into a closed powerful-actor loop:
+- **States** rely on corporate taxes from AI labs and automated firms. Corporate taxes averaged `11.5%` of OECD state revenue in `2022`. Compare that figure with `~30%` oil revenue in Norway, `~1/3` mining revenue in DRC, and `75%` oil revenue in Saudi Arabia.
+- **AI labs** become horizontal and vertical rentiers—Dario Amodei's "country of geniuses in a data center"—and wield state-like economic power.
+- **Companies** trade physical and compute inputs (land, energy, chips, data centers, robots) to serve powerful actors, gradually sidelining human consumers whose wages vanish.
+
+#### Breaking the Resource Curse: Lessons and Limits
+History shows two durable ways to break a resource curse:
+1. **Pre-existing democratic capacity:** Norway built stable democracy, low corruption, and strong courts decades before oil discovery. It turned oil rents into a `$1.7 trillion` (`>$300,000` per person) sovereign wealth fund. Few countries match Norway amid `19` consecutive years of global freedom decline through `2024`.
+2. **Economic diversification:** Saudi Arabia's Vision `2030` diversifies into human-centered sectors because oil will peak. Because AGI does not run out, this motive disappears by default.
+
+A third path—autocratic revolt threats—breaks down under AGI. Advanced AI expands state infrastructural power (Michael Mann's "Despotic Leviathan" via Bullock, Hammond, and Krier) and enables autonomous drone enforcement that neutralizes uprisings. Strong democracy is therefore a necessary precondition for breaking the intelligence curse.
+
+---
+
+### Chapter 5: Shaping the Social Contract
+
+> [!note] What the evidence supports
+> Cash can improve access without conveying control or meaning. Test purchasing power, funding and participation separately. Cash is flexible. Equity fluctuates. Compute requires productive use. Compare liquidity, access and who benefits.
+
+#### Material Incentives Reshape Institutions
+Institutional inertia is strong, yet long-run social structures track technological incentives. Historian Ian Morris (*Foragers, Farmers, and Fossil Fuels*) traces how plow agriculture favored rigid hierarchy while industrialization rewarded educated markets and political freedom. MacInnes et al. (*Anarchy as Architect*, `2024`) model how interstate competition forces states to adopt competitive structures even when a new technology lowers citizen welfare.
+
+Bronze metallurgy concentrated battlefield power in a tiny chariot elite because bronze was scarce. Iron metallurgy armed mass infantry armies, decentralized political power, and reduced inequality. Our modern blessing—that liberal democracy correlates with national competitiveness—is a historical contingency, not a law of nature.
+
+#### Why Three Passive Escape Hatches Fail
+The authors evaluate and reject relying solely on three common arguments that AI removes competitive pressure:
+1. **Abundance:** Material wealth cushions survival, yet neither greed nor interstate rivalry has an upper bound. Powerless citizens remain vulnerable even in comfort.
+2. **Domination (Singleton):** Gradual multipolar progress makes a clean single-actor takeover unlikely. Even if it occurred, concentrated power creates an irreversible corruption trap with no recourse.
+3. **Coordination ("Choice Transition"):** AI-assisted global coordination is valuable, yet labor-replacing AI arrives before institutions are ready to steer history collectively.
+
+#### Differential Technological Development and the Good Outcome
+Drawing on Vitalik Buterin's *My techno-optimism*, the authors reject a simple "speed up vs. slow down" slider. Technology is a branching tree. Builders decide which branches to accelerate, and those choices determine whether competitiveness stays aligned with human welfare.
+
+The **Good Outcome** satisfies four conditions:
+- Humans can create economic value and disrupt entrenched elites well after AGI.
+- Everyone enjoys a high standard of living that sustains a real human economy.
+- No single state, firm, or oligarchy monopolizes AGI or political power.
+- Regular people remain masters of their own future.
+
+---
+
+### Chapter 6: Breaking the Intelligence Curse (Technical and Policy Blueprint)
+
+> [!note] What the evidence supports
+> Access can spread capability and risk. Ownership without votes can leave control concentrated. Test rights, safeguards, exit and use.
+
+The roadmap works backwards across three coupled pillars. **Avert** prevents catastrophes so fear does not trigger authoritarian lockdowns. **Diffuse** keeps humans economically relevant and decentralizes ownership. **Democratize** keeps institutions anchored to citizens.
+
+#### Pillar 1: Avert (Hardening Enables Liberty)
+
+> [!warning] The Warning-Shot Centralization Trap
+> Unmitigated catastrophes unlock permanent power grabs (Robert Higgs's *Crisis and Leviathan* and Ole Wæver's securitization). The authors classify `5` warning-shot types: glitch, small human misuse, foreign rival attack (triggers domestic acceleration), large human-enabled catastrophe, and large autonomous rogue event. The final two trigger severe centralization—such as PauseAI's global veto above `1B` parameters, Bostrom's wearable "freedom tag" Panopticon, or nationalizing labs into a single "Project."
+
+To prevent both catastrophes and authoritarian lockdowns, the authors back a **Swiss Cheese** defense-in-depth stack (Buterin's `d/acc` and Bernardi et al.'s societal adaptation):
+
+| Risk Domain | Technical Solutions to Build | Supporting Policies |
+| :--- | :--- | :--- |
+| **Biosecurity** | Biological material KYC and purchase tracking, AI-assisted DNA synthesis screening for novel pathogens, wastewater surveillance, HVAC UV-C sterilization, mass-deployable triethylene glycol ("Haze") air sanitization, rapid vaccine trials | Operation Warp Speed-style defensive moonshots, mandatory DNA synthesis KYC, funded wastewater monitoring, gain-of-function bans |
+| **Cybersecurity (Hard)** | AI-scaled formal verification, "The Great Refactor" rewriting legacy infrastructure code, cheap static analysis, fuzzing, and pentesting, tamper-proof chip enclosures | Public procurement standards and defensive R&D grants for critical infrastructure |
+| **Cybersecurity (Soft)** | LLM spear-phishing scanners, automated log anomaly monitoring, AI-managed fine-grained IT permission systems | Security mandates for high-sensitivity agencies and frontier labs |
+| **Physical Security** | Counter-drone and autonomous weapon defense systems | Hardened physical defense standards |
+| **AI Alignment & Control** | Scalable oversight (RLHF, weak-to-strong generalization, debate), mechanistic and developmental interpretability, automated alignment research, security-mindset **AI Control** (safe even if misaligned) | Independent safety testing and defensive moonshot funding |
+
+#### Pillar 2: Diffuse (Augment Now, Decentralize and User-Align Long-Term)
+
+Diffusion runs in two stages. In the **short term**, human-augmenting tools extend the human-in-the-loop window so broad groups accumulate capital, data, and skills before full substitution arrives. The authors note Cursor's rapid adoption and METR's extrapolation (`~7` years to `1`-month horizons and `~9` years to `1`-year horizons at `80%` accuracy on clean software tasks, longer on vague context-rich work) as evidence that a multi-year augmentation window exists. Extending this window prevents Russian-style "shock therapy" oligarch capture and buys time for democratic adaptation.
+
+In the **long term**, direct human labor loses competitiveness. Humans then shift to delegation, ownership, value-setting, legal roles, and relationships. Decentralized ownership and **user-aligned AI** sustain that shift.
+
+##### Factorizing Agency Instead of Unitary Agents
+Agency breaks into separate parts: goals, situational awareness, planning, implementation, and action. Engineers do not need to push only "unitary agents" that replace humans end-to-end. They can build complementary intelligences such as tools, world models, retrieval systems, advisors, prediction markets, and Community Notes. Humans then hold the executive role and supply taste, exception handling, and Hayekian local tacit knowledge.
+
+##### Concrete Diffusion Tech Tree and Policies
+
+| Layer | Technologies to Build | Strategic Purpose |
+| :--- | :--- | :--- |
+| **Pro-Human Interfaces** | Jobs-grade AI tool UX, AR overlays, noninvasive BCIs | Raise human-AI bandwidth and cut oversight latency |
+| **Localized Models & Robotics** | Easy personal and SMB finetuning, open-source robotics hardware and task-specific finetunes | Scale local knowledge and personal taste outside central labs |
+| **Data & Compute Sovereignty** | Local data ownership, open-weights inference, careful data marketplaces, distributed training (Prime Intellect), local GPUs, attestable **confidential computing** | Protect private data moats and prevent `$20,000/month` lab-only access ceilings |
+| **User-Aligned AI (Long-Term)** | High-granularity alignment to each individual user instead of generic corporate norms | Tie agent income to individual human owners so states tax people, not autonomous entities |
+| **Diffusion Policies** | AI upskilling tutors, AI oversight training, new education models beyond short-horizon gradable tasks, bottleneck forecasting, **legal bans on AI owning assets, shares, C-suite roles, or board seats** | Keep humans legally and economically at the top of the value funnel |
+
+#### Pillar 3: Democratize (Anchor Institutions to Humans)
+
+Because the intelligence curse weakens state incentives to serve voters, strong democratic institutions must complement technical diffusion.
+
+| Cluster | Democratizing Technologies | Democratizing Policies |
+| :--- | :--- | :--- |
+| **Representation** | Personal **digital advocates** (Kulveit & Douglas et al.), large-scale qualitative citizen polling (`Talk to the City`) | Campaign finance reform and stronger anti-corruption laws |
+| **Verification & Trust** | Anonymized biometric proof-of-humanity (World Network), verifiably-private **AI third-party auditors**, impartial AI advisers, automated lobbying and government trackers | Lean, competent bureaucracy with lower bloat and stronger public oversight |
+| **Coordination** | AI-assisted complex multi-party contract negotiation, automated AI-enforced contracts | Faster courts and legislatures so an AI-accelerated executive cannot bypass checks |
+| **Information & Distribution** | Scaled distributed fact-checking (`Community Notes`), non-addictive **"internet gloves"** for platform feeds | Preemptive sovereign wealth funds holding stakes in automated firms with direct citizen dividends, plus constitutional basic-needs guarantees |
+
+---
+
+<img alt="The distribution question — Total production — How much is available?. Bargaining power — Who gets a say?" width="720" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3MjAiIGhlaWdodD0iMzI1IiB2aWV3Qm94PSIwIDAgNzIwIDMyNSIgcm9sZT0iaW1nIj48dGl0bGU+VGhlIGRpc3RyaWJ1dGlvbiBxdWVzdGlvbjwvdGl0bGU+PGRlc2M+VG90YWwgcHJvZHVjdGlvbiDigJQgSG93IG11Y2ggaXMgYXZhaWxhYmxlPy4gQmFyZ2FpbmluZyBwb3dlciDigJQgV2hvIGdldHMgYSBzYXk/PC9kZXNjPjxyZWN0IHdpZHRoPSI3MjAiIGhlaWdodD0iMzI1IiByeD0iMTQiIGZpbGw9IiNGQUY5RjYiLz48dGV4dCB4PSIyOSIgeT0iMzkiIGZvbnQtZmFtaWx5PSInU2Vnb2UgVUknLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjNDY1QjZEIiBmb250LXdlaWdodD0iNjAwIj5TSU5HVUxBUklUWSAgICAvICAgIDQ1ICAgwrcgICAwMzwvdGV4dD48dGV4dCB4PSI2OTAiIHk9IjM5IiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiNBQjQzMjkiIGZvbnQtd2VpZ2h0PSI2MDAiPkNPTVBBUklTT048L3RleHQ+PHBhdGggZD0iTTMwIDU3SDY5MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDdEMUM1IiBzdHJva2Utd2lkdGg9IjEuNCIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjx0ZXh0IHg9IjI5IiB5PSIxMDgiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLCAnVGltZXMgTmV3IFJvbWFuJywgc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzE5MzU1NCIgZm9udC13ZWlnaHQ9IjQwMCI+VGhlIGRpc3RyaWJ1dGlvbiBxdWVzdGlvbjwvdGV4dD48cGF0aCBkPSJNMzEgMTU3IEM2NyAxNTcgODcgMTY2LjggMTE3IDE2Ni44IiBmaWxsPSJub25lIiBzdHJva2U9IiMxOTM1NTQiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTMxIDE2MiBDNjcgMTYyIDg3IDE2OC42IDExNyAxNjguNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTkzNTU0IiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAxNjcgQzY3IDE2NyA4NyAxNzAuNCAxMTcgMTcwLjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE5MzU1NCIgc3Ryb2tlLXdpZHRoPSIxLjciIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzEgMTcyIEM2NyAxNzIgODcgMTcyLjIgMTE3IDE3Mi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMxOTM1NTQiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTMxIDE3NyBDNjcgMTc3IDg3IDE3NC4wIDExNyAxNzQuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTkzNTU0IiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAxODIgQzY3IDE4MiA4NyAxNzUuOCAxMTcgMTc1LjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE5MzU1NCIgc3Ryb2tlLXdpZHRoPSIxLjciIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzEgMTg3IEM2NyAxODcgODcgMTc3LjYgMTE3IDE3Ny42IiBmaWxsPSJub25lIiBzdHJva2U9IiMxOTM1NTQiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTMxIDE5MiBDNjcgMTkyIDg3IDE3OS40IDExNyAxNzkuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTkzNTU0IiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjx0ZXh0IHg9IjE0OCIgeT0iMTY3IiBmb250LWZhbWlseT0iJ1NlZ29lIFVJJywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjMiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzE5MzU1NCIgZm9udC13ZWlnaHQ9IjYwMCI+VG90YWwgcHJvZHVjdGlvbjwvdGV4dD48dGV4dCB4PSIxNDgiIHk9IjE5OSIgZm9udC1mYW1pbHk9IidTZWdvZSBVSScsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiM0NjVCNkQiIGZvbnQtd2VpZ2h0PSI0MDAiPkhvdyBtdWNoIGlzIGF2YWlsYWJsZT88L3RleHQ+PHBhdGggZD0iTTMxIDI0NyBDNjcgMjQ3IDg3IDI3MS4yIDExNyAyNzEuMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTc2NTUzIiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyNTIgQzY3IDI1MiA4NyAyNjkuNCAxMTcgMjY5LjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3NjU1MyIgc3Ryb2tlLXdpZHRoPSIxLjciIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzEgMjU3IEM2NyAyNTcgODcgMjY3LjYgMTE3IDI2Ny42IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzY1NTMiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTMxIDI2MiBDNjcgMjYyIDg3IDI2NS44IDExNyAyNjUuOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTc2NTUzIiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyNjcgQzY3IDI2NyA4NyAyNjQuMCAxMTcgMjY0LjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3NjU1MyIgc3Ryb2tlLXdpZHRoPSIxLjciIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMzEgMjcyIEM2NyAyNzIgODcgMjYyLjIgMTE3IDI2Mi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNzY1NTMiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTMxIDI3NyBDNjcgMjc3IDg3IDI2MC40IDExNyAyNjAuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTc2NTUzIiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyODIgQzY3IDI4MiA4NyAyNTguNiAxMTcgMjU4LjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3NjU1MyIgc3Ryb2tlLXdpZHRoPSIxLjciIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48dGV4dCB4PSIxNDgiIHk9IjI1NyIgZm9udC1mYW1pbHk9IidTZWdvZSBVSScsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjIzIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMxNzY1NTMiIGZvbnQtd2VpZ2h0PSI2MDAiPkJhcmdhaW5pbmcgcG93ZXI8L3RleHQ+PHRleHQgeD0iMTQ4IiB5PSIyODkiIGZvbnQtZmFtaWx5PSInU2Vnb2UgVUknLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjNDY1QjZEIiBmb250LXdlaWdodD0iNDAwIj5XaG8gZ2V0cyBhIHNheT88L3RleHQ+PHBhdGggZD0iTTE0OCAyMTlINjg1IiBmaWxsPSJub25lIiBzdHJva2U9IiNEN0QxQzUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg==">
+
+Output and political influence can move in opposite directions. Ownership and public institutions connect the two.
+
+### Chapter 7: History is Yours to Write (Action Procedure)
+
+Three traps paralyze action today: personal-exception complacency ("my job is safe"), capability denial (moving goalposts), and passive utopian optimism ("we will write poetry" without power). Reject passive hope and execute by role:
+
+1. **If you work in government**, forecast AI capability bottlenecks and draft post-AGI institutional policies now.
+2. **If you work at a think tank**, publish concrete technical and fiscal policies for a post-AGI transition.
+3. **If you work at an AI lab**, audit your organization's financial incentives and build stronger internal governance.
+4. **If you are an ambitious builder**, leave closing prestige tracks and start companies that diffuse AI ownership.
+5. **If you are an investor**, fund products, interfaces, and infrastructure that keep humans in control.
+
+---
+
+### Integration with Your AI Engineering and Singularity Canon
+
+This essay maps directly onto your AI Engineering and Singularity stack. It exposes deep alignment alongside one central strategic tension:
+
+- **Shared Diagnosis (`S-02` & Singularity):** Chapters 2–4 match [[03-Knowledge/1-Singularity/01-Foundations/04-Scarcity-Axioms-and-Verdict-Theory#Eight tests for a durable advantage|7.1 Axioms]], [[03-Knowledge/1-Singularity/03-Humanity-Agency-and-Skills/01-Getting-Away-From-Labor-Thesis|GETTING-AWAY-FROM-LABOR-THESIS]], and [[03-Knowledge/1-Singularity/03-Humanity-Agency-and-Skills/02-Getting-Away-From-Labor-Guide|GETTING-AWAY-FROM-LABOR-GUIDE]]. Cognitive labor commoditizes in exposed tasks. Capital can capture rising returns where ownership concentrates. Pure human labor can lose bargaining power where workers lack substitutes, organization, or public ownership — while states still face voters, legitimacy, consumption, and cooperation needs, so permanent elite control is not guaranteed.
+- **Individual Survival vs. System Defense (`7.7` vs. Ch. 6):** [[03-Knowledge/1-Singularity/06-Receipts-Critiques-and-Falsifiers/01-Failure-Modes-and-The-Macro-Case-Against#Nine objections to the argument|7.7 Failure Modes]] and [[01-Productivity/5-Skills/AI Engineering|AI Engineering]] target **individual** survival. They prioritize `R1-R8` ownership, `R5` eval/data moats, `A8` switching costs, and `R3` liability boundaries. Drago and Laine target the **civilization** equilibrium through `Avert`, `Diffuse`, and `Democratize`.
+- **Concrete Engineering Overlap (`P-03` & `6.71`):** See [[01-Productivity/2-Projects/Active/Project JARVIS]] and [[03-Knowledge/2-Mind/6-Self-and-Learning/6.71-Learning-AI#Stage 7 — Sovereignty and deployment|6.71 Learning AI — Stage 7 (Sovereignty)]]. Your local compute, owned private data, and personal AI stack implement Chapter 6's **Diffuse** pillar directly.
+- **Companion Harness Note:** Pair this macro strategy note with [[01-Productivity/5-Skills/AI-Engineering/Unhobbling-Agent-Harnesses|Unhobbling Agent Harnesses]] for day-to-day frontier harness craft.
+
+> [!quote]- Earlier wording
+> Cognitive labor commoditizes, capital captures rising returns, and pure human labor loses bargaining power.
+
+#### External References
+
+- [The Intelligence Curse — Full Site](https://intelligence-curse.ai/)
+- [The Intelligence Curse — Complete PDF](https://intelligence-curse.ai/intelligence-curse.pdf)
+- [About the Authors and Related Work](https://intelligence-curse.ai/about/)
+- [Gradual Disempowerment](https://gradual-disempowerment.ai/)
+
+---
+
+[[03-Knowledge/1-Singularity/README|Singularity home]] · [[03-Knowledge/1-Singularity/01-Foundations/03-Post-Labor-Economics-and-Demand|Post-labor economics and demand]] · [[03-Knowledge/1-Singularity/04-Voices-and-Thinkers/04-Tao-Lin-Anthropic-and-Palisade|Tao Lin on capability, control, and timing]]
+
+> [!quote]- Earlier wording preserved in full
+> - **Shared Diagnosis (`S-02` & Singularity):** Chapters 2–4 match [[03-Knowledge/1-Singularity/01-Foundations/04-Scarcity-Axioms-and-Verdict-Theory#Eight tests for a durable advantage|7.1 Axioms]], [[03-Knowledge/1-Singularity/03-Humanity-Agency-and-Skills/01-Getting-Away-From-Labor-Thesis|GETTING-AWAY-FROM-LABOR-THESIS]], and [[03-Knowledge/1-Singularity/03-Humanity-Agency-and-Skills/02-Getting-Away-From-Labor-Guide|GETTING-AWAY-FROM-LABOR-GUIDE]]. Cognitive labor commoditizes, capital captures rising returns, and pure human labor loses bargaining power.
