@@ -60,7 +60,7 @@ These are personal study notes, not published analysis. Claims are the author's 
 3. [LIFE OS -- Command Center](LIFE%20OS%20--%20Command%20Center.md)
 4. [Lessons on Singularity](Lessons%20on%20Singularity.md)
 5. [My Strategy For Singularity](My%20Strategy%20For%20Singularity.md)
-6. [README](README.md)
+6. [Vault-Home](Vault-Home.md)
 7. [Superintelligence Has Arrived](Superintelligence%20Has%20Arrived.md)
 8. [What to Do - An Action Plan For Singularity](What%20to%20Do%20-%20An%20Action%20Plan%20For%20Singularity.md)
 9. [my understanding of this offer](my%20understanding%20of%20this%20offer.md)
